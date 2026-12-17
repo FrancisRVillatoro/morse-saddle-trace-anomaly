@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article it accompanies and this software."
+title: "Code for the article State-independent divergence of the quantum stress tensor at Morse saddles of topology-changing spacetimes"
+type: software
+authors:
+  - family-names: Villatoro
+    given-names: Francisco R.
+    affiliation: "Escuela de Ingenierías Industriales, Universidad de Málaga"
+    orcid: "https://orcid.org/0000-0003-4314-6213"
+    email: frvillatoro@uma.es
+version: "1.0"
+date-released: 2026-12-17
+license: MIT
+repository-code: "https://github.com/FrancisRVillatoro/morse-saddle-trace-anomaly"
+keywords:
+  - topology change
+  - Morse spacetimes
+  - quantum fields in curved spacetime
+  - trace anomaly
+  - Hadamard states
+  - Bach tensor
+  - self-similarity
+abstract: "Python scripts that reproduce every number, formula and figure of the article State-independent divergence of the quantum stress tensor at Morse saddles of topology-changing spacetimes: symbolic verification of the self-similar cylinder metric of homogeneous Morse saddles, of its time function, static conformal frames and Bach tensor, of the Hadamard coefficient that fixes the logarithmic term of the renormalized stress tensor, the logarithmic Weyl residues, the integrated stress coefficients, the lowest eigenvalue of the static operator of the symmetric index-two saddles and an exact rational certificate of its threshold."
